@@ -304,3 +304,49 @@ body.dark-mode footer {
         margin-top: 40px;
     }
 }
+
+
+body {
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.theme-button {
+    background-color: #D9A5A5;
+    color: #493B3B;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+
+body.dark-theme {
+    background-color: #211D29;
+    color: #F7EDF2;
+}
+
+body.dark-theme .navbar {
+    background-color: #2D2635 !important;
+}
+
+body.dark-theme .navbar a,
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme p {
+    color: #F7EDF2;
+}
+
+body.dark-theme .hero-section,
+body.dark-theme .card,
+body.dark-theme .contact-section {
+    background-color: #302939;
+    color: #F7EDF2;
+}
+
+body.dark-theme .theme-button {
+    background-color: #E7B8C7;
+    color: #302939;
+}
